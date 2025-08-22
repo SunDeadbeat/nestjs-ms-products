@@ -1,5 +1,6 @@
 import { Logger } from '@nestjs/common';
 import joi from 'joi';
+import 'dotenv/config';
 
 interface EnvVars {
   PORT: number;
